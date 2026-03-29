@@ -2,11 +2,12 @@ const path = require('path');
 const express = require('express');
 const cors = require('cors');
 const dotenv = require('dotenv');
+
+dotenv.config({ path: path.join(__dirname, '..', '..', '.env') });
+
 const categoriesRouter = require('./routes/categories');
 const toysRouter = require('./routes/toys');
 const errorHandler = require('./middleware/error');
-
-dotenv.config({ path: path.join(__dirname, '..', '..', '.env') });
 
 const app = express();
 
